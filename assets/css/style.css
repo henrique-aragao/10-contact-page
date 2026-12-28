@@ -1,0 +1,377 @@
+@charset "UTF-8";
+@import url('variables.css');
+
+/* ========== Inicio do estilo global ========== */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    outline: 1px solid re;
+}
+
+h1, h2, h3{
+    font-family: var(--fonte-titulo);
+    color: var(--cor-texto-principal);
+    line-height: 1.4;
+}
+
+h1{
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.6rem;
+}
+
+h3{
+    font-size: 1.2rem;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+p, a{
+    font-size: 1.1rem;
+}
+
+ul {
+    list-style: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+body{
+    font-family: var(--fonte-texto);
+    background-color: var(--cor-fundo);
+}
+
+html{
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--cor-primaria) var(--cor-fundo);
+}
+
+::-webkit-scrollbar{
+    width: 12px;
+}
+
+::-webkit-scrollbar-track{
+    background-color: var(--cor-fundo);
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: var(--cor-primaria);
+    border-radius: 10px;
+    border: 3px solid var(--cor-fundo); 
+}
+
+.botao-orcamento:active, .botao-enviar:active, .btn-enviar:active{
+    transform: translateY(3px);
+}
+/* ========== Fim do estilo global ========== */
+
+
+/* ========== Inicio do Menu da pagina ========== */
+header{
+    box-shadow: 2px 0px 5px #00000013;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 100px;
+}
+
+.logo-menu{
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
+.logo-txt p {
+    color: var(--cor-texto-principal);
+}
+
+.menu{
+    flex: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.menu-responsivo{
+    display: none;
+}
+
+.menu-nave {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    isolation: isolate;
+    list-style: none;
+}
+
+.menu-nave {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    isolation: isolate;
+    list-style: none;
+}
+
+.menu-nave::before {
+    position: absolute;
+    content: '';
+    z-index: -1;
+    position-anchor: --pill;
+    inset: anchor(top) anchor(right) anchor(bottom) anchor(left);
+    border-bottom: 2px solid var(--cor-primaria);
+    opacity: 1;
+    transition: inset .4s ease;
+    pointer-events: none;
+}
+
+.menu-nave a {
+    color: var(--cor-texto-principal);
+    text-decoration: none;
+    transition: color .3s;
+    position: relative;
+    z-index: 2;
+    padding: 5px;
+}
+
+.menu-nave li:hover a,
+.menu-nave li.ativo a {
+    color: var(--cor-primaria);
+}
+
+.menu-nave li {
+    padding: 10px 0;
+    position: relative;
+}
+
+.menu-nave li::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -50px;
+    right: -50px;
+    z-index: 1;
+}
+
+.menu-nave li.ativo {
+    anchor-name: --pill;
+}
+
+.menu-nave li:hover {
+    anchor-name: --pill;
+}
+
+.menu-nave:has(li:not(.ativo):hover) li.ativo {
+    anchor-name: none;
+}
+
+.me-nav{
+    flex: 1;
+}
+
+.button-nav{
+    flex: 1;
+    text-align: center;
+}
+
+.botao-orcamento{
+    background-color: var(--cor-secundaria);
+    transition: background-color .3s, transform .2s;
+}
+
+.botao-orcamento:hover{
+    background-color: var(--cor-secundaria-hover) !important;
+}
+/* ========== Fim do Menu da pagina ========== */
+
+
+/* ========== Inicio do conteudo da pagina  Contato ========== */
+.botao-enviar{
+    background-color: var(--cor-secundaria-hover) ;
+    transition: background-color .3s, transform .2s;
+    border-radius: 20px;
+}
+
+.botao-enviar:hover{
+    background-color: var(--cor-secundaria-hover-escura) !important;
+}
+
+.icones i{
+    font-size: 1.2rem;
+}
+
+.mapa-container {
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    margin: 20px auto;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.btn-mapa{
+    background-color: white;
+    border: 2px solid var(--cor-primaria);
+    color: var(--cor-primaria);
+    font-weight: 500;
+}
+
+.btn-mapa:hover{
+    border-color: var(--cor-primaria-hover);
+    color: var(--cor-primaria-hover);
+}
+
+.icon-google{
+    color: var(--cor-primaria);
+}
+
+.btn-mapa:hover .icon-google{
+    color: var(--cor-primaria-hover);
+}
+
+form{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-radio{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.form-control{
+    border: 1px solid #9b9b9b;
+    transition:  border .3s, box-shadow .3s, border-radius .3s;
+}
+
+.campo label, .moti{
+    font-weight: 600;
+}
+
+.form-control:focus{
+    border-color: var(--cor-primaria);
+    box-shadow: 0px 0px 10px #2564eb81;
+    border-radius: 10px;
+}
+
+.nome, .email{
+    flex: 0 0 47%;
+}
+
+.tele{
+    flex: 0 0 47%;
+}
+
+.mot{
+    flex: 0 0 100%;
+}
+
+textarea{
+    resize: none;
+    width: 100%;
+    height: 200px;
+}
+
+.btn-enviar{
+    margin: auto;
+    background-color: var(--cor-primaria);
+    color: white !important;
+    transition: transform .2s, background-color.2s;
+}
+
+.btn-enviar:hover{
+    background-color: var(--cor-primaria-hover) !important;
+}
+/* ========== Fim do conteudo da pagina  Contato ========== */
+
+
+/* ========== Inicio do Rodape da pagina ========== */
+.rodape{
+    background-color: var(--cor-rodape);
+    color: white;
+    padding: 20px;
+}
+
+.rodape h3, .rodape a{
+    color: white;
+}
+
+.rod{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.logo-rd{
+    max-width: 300px;
+}
+
+.logo-rod{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rodape img{
+    max-width: 40px;
+}
+
+
+.lk{
+    position: relative;
+    overflow: hidden;
+}
+
+.lk::before{
+    content: "";
+    position: absolute;
+    background-color: white;
+    bottom: 0;
+    left: 50%;
+    top: 50%;
+    width: 40px;
+    height: 40px;
+    z-index: 1;
+    border-radius: 10px;
+    transform: translate(-50%, -50%);
+}
+
+.lk img{
+    position: relative;
+    z-index: 2;
+}
+/* ========== Fim do Rodape da pagina ========== */
