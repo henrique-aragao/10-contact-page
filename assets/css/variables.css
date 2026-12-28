@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --cor-primaria: #2563EB;
+    --cor-primaria-hover: #1e4ac2;
+    --cor-secundaria: #da8e0b;
+    --cor-secundaria-hover: #d1890d;
+    --cor-secundaria-hover-escura: #c98207;
+    --cor-fundo: #f0f1f3;
+    --cor-texto-principal: #0F172A;
+    --cor-texto-secundari: #64748B;
+    --cor-rodape: #0F172A;
+
+    --fonte-titulo: 'Poppins', sans-serif;
+    --fonte-texto: 'Inter', sans-serif;
+}
