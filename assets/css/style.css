@@ -77,6 +77,13 @@ html{
 .botao-orcamento:active, .botao-enviar:active, .btn-enviar:active{
     transform: translateY(3px);
 }
+
+.botao-orcamento:focus-visible, .botao-enviar:focus-visible{
+    outline: 2px solid var(--cor-secundaria-hover);
+    outline-offset: 4px;
+    background-color: var(--cor-secundaria-hover);
+    transform: translateY(3px);
+}
 /* ========== Fim do estilo global ========== */
 
 
@@ -122,16 +129,6 @@ header{
     list-style: none;
 }
 
-.menu-nave {
-    padding: 0;
-    margin: 0;
-    display: flex;
-    justify-content: space-evenly;
-    position: relative;
-    isolation: isolate;
-    list-style: none;
-}
-
 .menu-nave::before {
     position: absolute;
     content: '';
@@ -151,6 +148,12 @@ header{
     position: relative;
     z-index: 2;
     padding: 5px;
+}
+
+.menu-nave a:focus-visible{
+    outline: 2px solid var(--cor-primaria);
+    color: var(--cor-primaria);
+    border-radius: 10px;
 }
 
 .menu-nave li:hover a,
@@ -243,8 +246,8 @@ iframe {
 }
 
 .btn-mapa:hover{
-    border-color: var(--cor-primaria-hover);
-    color: var(--cor-primaria-hover);
+    border-color: var(--cor-primaria-hover) !important;
+    color: var(--cor-primaria-hover) !important;
 }
 
 .icon-google{
@@ -252,6 +255,17 @@ iframe {
 }
 
 .btn-mapa:hover .icon-google{
+    color: var(--cor-primaria-hover);
+}
+
+.btn-mapa:focus-visible{
+    outline: 2px solid var(--cor-primaria-hover);
+    outline-offset: 4px;
+    border-color: var(--cor-primaria-hover);
+    color: var(--cor-primaria-hover);
+}
+
+.btn-mapa:focus-visible .icon-google{
     color: var(--cor-primaria-hover);
 }
 
@@ -299,6 +313,11 @@ form{
     flex: 0 0 100%;
 }
 
+.rad input:focus-visible{
+    outline: 1px solid var(--cor-primaria-hover);
+    outline-offset: 2px;
+}
+
 textarea{
     resize: none;
     width: 100%;
@@ -314,6 +333,13 @@ textarea{
 
 .btn-enviar:hover{
     background-color: var(--cor-primaria-hover) !important;
+}
+
+.btn-enviar:focus-visible{
+    outline: 2px solid var(--cor-primaria-hover);
+    background-color: var(--cor-primaria-hover) !important;
+    outline-offset: 4px;
+    transform: translateY(3px);
 }
 /* ========== Fim do conteudo da pagina  Contato ========== */
 
@@ -373,5 +399,10 @@ textarea{
 .lk img{
     position: relative;
     z-index: 2;
+}
+
+.lista a:focus-visible{
+    outline: 2px solid white;
+    outline-offset: 4px;
 }
 /* ========== Fim do Rodape da pagina ========== */
